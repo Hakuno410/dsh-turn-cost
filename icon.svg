@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Turn cost">
+  <defs>
+    <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0b429"/>
+      <stop offset="100%" stop-color="#e8730c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#tc-bg)"/>
+  <rect x="2" y="2" width="60" height="30" rx="16" fill="#ffffff" opacity="0.12"/>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#ffffff" stroke-width="3.4"/>
+  <path d="M24.5 22.5 32 31.5l7.5-9M32 31.5v14M26.5 36.5h11M26.5 41h11"
+        fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

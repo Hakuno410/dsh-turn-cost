@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local state
+*.log
+.pnpm-debug.log*
+npm-debug.log*
+yarn-error.log
+
+# Release artefacts live outside the repo
+dsh-turn-cost-*.zip
+
+# Build output (this plugin has none, but keep it clean)
+dist/
+*.tsbuildinfo

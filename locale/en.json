@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Turn cost",
+    "description": "Under every completed turn: this turn's tokens split by cache-hit input, cache-miss input and output, each priced, plus the context occupancy line.",
+    "detail": "docs/DETAIL.md"
+  }
+}
